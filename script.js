@@ -72,9 +72,6 @@ if (title.value.trim() != "" && price.value != "" && category.value != "" && dat
     count.style.display = "block";
   }
 
-}else{
-      alert("enter value ( title,price,category) \n must count < 100 element   ")
-
 }
 
 
@@ -242,6 +239,7 @@ function searchData(value)
 
 }
 }
+
 
 
 
